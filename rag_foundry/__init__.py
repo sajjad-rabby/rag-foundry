@@ -17,7 +17,7 @@ from rag_foundry.index import InMemoryIndex, build_index_from_paths
 from rag_foundry.retrieve import hybrid_search
 from rag_foundry.generate import Answer, Refusal, LLMError, answer_question
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
 
 __all__ = [
     "RagConfig",
